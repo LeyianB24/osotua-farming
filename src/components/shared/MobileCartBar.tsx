@@ -8,12 +8,13 @@ export default function MobileCartBar() {
   const pathname = usePathname();
   const { cartCount, cartTotal } = useCart();
 
-  // Hide if cart is empty or already on cart/checkout/admin pages
+  // Hide if cart is empty or already on cart/checkout/portal pages
   if (cartCount === 0) return null;
   if (
     pathname === "/cart" ||
     pathname === "/checkout" ||
-    pathname?.startsWith("/admin")
+    pathname?.startsWith("/admin") ||
+    pathname?.startsWith("/dashboard")
   ) {
     return null;
   }

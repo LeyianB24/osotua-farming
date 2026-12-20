@@ -2,6 +2,7 @@
 
 import { useEffect } from "react"
 import Link from "next/link"
+import { usePathname } from "next/navigation"
 
 export default function DashboardError({
   error,
@@ -10,6 +11,10 @@ export default function DashboardError({
   error: Error & { digest?: string }
   reset: () => void
 }) {
+  const pathname = usePathname()
+  const isAdmin = pathname?.startsWith("/admin")
+  const portalHref = isAdmin ? "/admin" : "/dashboard"
+  const portalLabel = isAdmin ? "Admin HQ" : "Member Portal"
   useEffect(() => {
     console.error("Dashboard route error:", error)
   }, [error])
@@ -46,11 +51,11 @@ export default function DashboardError({
           </button>
 
           <Link
-            href="/dashboard"
+            href={portalHref}
             className="w-full sm:w-auto px-5 py-2.5 rounded-[2px] text-xs font-mono uppercase tracking-wider font-bold border border-[#DDD4C4] hover:bg-[#FAF7F2] text-[#5C4A2A] transition-all flex items-center justify-center gap-2"
           >
             <i className="bi bi-grid-fill text-sm" />
-            <span>Dashboard</span>
+            <span>{portalLabel}</span>
           </Link>
         </div>
       </div>

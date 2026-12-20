@@ -10,8 +10,8 @@ export default function FloatingConcierge() {
   const [isOpen, setIsOpen] = useState(false);
   const [customMsg, setCustomMsg] = useState("");
 
-  // Hide on admin console routes
-  if (pathname?.startsWith("/admin")) return null;
+  // Hide on portal routes (admin console and member dashboard)
+  if (pathname?.startsWith("/admin") || pathname?.startsWith("/dashboard")) return null;
 
   const handleSendCustom = (e: React.FormEvent) => {
     e.preventDefault();

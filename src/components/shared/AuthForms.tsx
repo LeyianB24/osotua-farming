@@ -1,7 +1,7 @@
 "use client"
 
 import { useState } from "react"
-import { signIn } from "next-auth/react"
+import { signIn, getSession } from "next-auth/react"
 import { useRouter, useSearchParams } from "next/navigation"
 import Link from "next/link"
 import Image from "next/image"
@@ -29,8 +29,18 @@ export function LoginClient() {
       setError("Invalid email or password. Please try again.")
       setLoading(false)
     } else {
+      const session = await getSession()
+      const role = (session?.user as { role?: string } | undefined)?.role
+      const isAdmin = role === "ADMIN"
       const callbackUrl = searchParams.get("callbackUrl")
-      router.push(callbackUrl?.startsWith("/") ? callbackUrl : "/dashboard")
+      const isSafeCallback =
+        !!callbackUrl && callbackUrl.startsWith("/") && !callbackUrl.startsWith("//")
+      const allowedCallback =
+        isSafeCallback && (!callbackUrl.startsWith("/admin") || isAdmin)
+
+      const destination = allowedCallback ? callbackUrl : isAdmin ? "/admin" : "/dashboard"
+      router.push(destination)
+      router.refresh()
     }
   }
 

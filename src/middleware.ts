@@ -2,20 +2,21 @@ import { auth } from "@/lib/auth.edge"
 import { NextResponse } from "next/server"
 
 export default auth((req) => {
-  const { pathname } = req.nextUrl
+  const { pathname, search } = req.nextUrl
+  const callbackPath = `${pathname}${search}`
   const isAdmin = pathname.startsWith("/admin")
   const isDashboard = pathname.startsWith("/dashboard")
 
   if (isDashboard && !req.auth?.user) {
     const loginUrl = new URL("/login", req.url)
-    loginUrl.searchParams.set("callbackUrl", pathname)
+    loginUrl.searchParams.set("callbackUrl", callbackPath)
     return NextResponse.redirect(loginUrl)
   }
 
   if (isAdmin) {
     if (!req.auth?.user) {
       const loginUrl = new URL("/login", req.url)
-      loginUrl.searchParams.set("callbackUrl", pathname)
+      loginUrl.searchParams.set("callbackUrl", callbackPath)
       return NextResponse.redirect(loginUrl)
     }
 

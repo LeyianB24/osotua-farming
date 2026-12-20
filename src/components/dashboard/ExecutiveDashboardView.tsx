@@ -149,16 +149,15 @@ export default function ExecutiveDashboardView({
   const pathname = usePathname()
   const isAdmin = pathname?.startsWith("/admin")
 
-  // Use authenticated user's name if available, fallback to design reference
-  const firstName = user?.name ? user.name.split(" ")[0] : "Kamau"
-  const userInitials = user?.name
-    ? user.name
-        .split(" ")
-        .map((n) => n[0])
-        .join("")
-        .slice(0, 2)
-        .toUpperCase()
-    : "KA"
+  // Use authenticated user's name if available
+  const firstName = user?.name ? user.name.split(" ")[0] : isAdmin ? "Admin" : "Member"
+  const userInitials = (user?.name || (isAdmin ? "Estate Admin" : "Osotua Member"))
+    .split(" ")
+    .filter(Boolean)
+    .map((n) => n[0])
+    .join("")
+    .slice(0, 2)
+    .toUpperCase()
 
   // Merge real orders if present, otherwise default to high-fidelity reference orders
   const displayOrders: OrderItem[] =
@@ -306,7 +305,7 @@ export default function ExecutiveDashboardView({
                     )}
                   </div>
                   <div className="min-w-0 flex-1">
-                    <div className="font-bold text-sm text-[#1A1208] truncate">{user?.name || "Kamau Achola"}</div>
+                    <div className="font-bold text-sm text-[#1A1208] truncate">{user?.name || (isAdmin ? "Estate Admin" : "Osotua Member")}</div>
                     <div className="text-[11px] text-[#7A6C5B] font-mono uppercase">
                       {user?.role || (isAdmin ? "Estate Administrator" : "Ranch Patron")}
                     </div>
@@ -339,12 +338,12 @@ export default function ExecutiveDashboardView({
                   )}
 
                   <Link
-                    href="/dashboard"
+                    href={isAdmin ? "/admin" : "/dashboard"}
                     onClick={() => setProfileMenuOpen(false)}
                     className="w-full text-left px-2 py-1.5 rounded-[2px] hover:bg-[#EFE9DF] text-xs text-[#1A1208] flex items-center gap-2 transition-colors block"
                   >
                     <i className="bi bi-gear text-sm text-[#7A6C5B]" />
-                    <span>Account Settings</span>
+                    <span>{isAdmin ? "Admin Overview" : "Portal Overview"}</span>
                   </Link>
                 </div>
 

@@ -1,11 +1,18 @@
 import { prisma } from "@/lib/prisma"
 import { auth } from "@/lib/auth"
+import { redirect } from "next/navigation"
 import ExecutiveDashboardView from "@/components/dashboard/ExecutiveDashboardView"
 
 export const metadata = { title: "Admin Portal — Osotua Farming" }
 
 export default async function AdminPage() {
   const session = await auth()
+  if (!session?.user?.id) {
+    redirect("/login?callbackUrl=/admin")
+  }
+  if ((session.user as { role?: string }).role !== "ADMIN") {
+    redirect("/dashboard")
+  }
 
   const [breeds, ordersCount, recentOrders] = await Promise.all([
     prisma.breed.count().catch(() => 0),
@@ -27,8 +34,8 @@ export default async function AdminPage() {
   return (
     <ExecutiveDashboardView
       user={{
-        name: session?.user?.name || "Kamau Achola",
-        email: session?.user?.email || "admin@osotuafarming.co.ke",
+        name: session.user.name || "Estate Admin",
+        email: session.user.email || "",
         role: "Estate Administrator",
       }}
       stats={{

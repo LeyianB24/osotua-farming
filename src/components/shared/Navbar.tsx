@@ -5,6 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useCallback, useRef } from "react";
 import { AnimatePresence, motion } from "framer-motion";
+import { useSession } from "next-auth/react";
 
 import { useCart } from "./CartContext";
 import { LOGO } from "@/lib/images";
@@ -43,6 +44,10 @@ export default function Navbar({
   cartCount?: number;
 }) {
   const pathname = usePathname();
+  const { data: session } = useSession();
+  const isAdminUser = (session?.user as { role?: string } | undefined)?.role === "ADMIN";
+  const portalHref = isAdminUser ? "/admin" : "/dashboard";
+  const portalLabel = isAdminUser ? "Admin Portal" : "Member Portal";
 
   const { cartCount: contextCartCount } = useCart();
 
@@ -245,15 +250,15 @@ export default function Navbar({
           {/* DESKTOP ACTIONS */}
           <div className="os-navbar-actions">
             <Link
-              href="/dashboard"
+              href={portalHref}
               className={[
                 "os-member-link",
-                isActivePath(pathname, "/dashboard")
+                isActivePath(pathname, portalHref)
                   ? "os-member-link-active"
                   : "",
               ].join(" ")}
             >
-              Member Portal
+              {portalLabel}
             </Link>
 
             <Link
@@ -410,14 +415,14 @@ export default function Navbar({
                   })}
                 </nav>
 
-                {/* Member Portal */}
+                {/* Portal Link */}
                 <Link
-                  href="/dashboard"
+                  href={portalHref}
                   onClick={closeMenu}
                   className="os-mobile-member-link"
                 >
                   <i className="bi bi-person-circle" aria-hidden="true" />
-                  <span>Member Portal</span>
+                  <span>{portalLabel}</span>
                   <i className="bi bi-arrow-right" aria-hidden="true" />
                 </Link>
 
