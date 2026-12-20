@@ -43,7 +43,8 @@ cp .env.example .env
 | `DATABASE_URL` | Pooled Neon PostgreSQL connection URL | `postgresql://user:pass@ep-xyz-pooler.neon.tech/osotua` |
 | `DIRECT_URL` | Direct Neon PostgreSQL connection URL | `postgresql://user:pass@ep-xyz.neon.tech/osotua` |
 | `NEXTAUTH_SECRET` | 32-character random string for JWT signing | `openssl rand -base64 32` |
-| `NEXTAUTH_URL` | Base application URL | `http://localhost:3000` (Dev) / `https://osotuafarming.co.ke` (Prod) |
+| `NEXTAUTH_URL` | Base application URL | `http://localhost:3000` (Dev) / `https://www.osotuafarming.website` (Prod) |
+| `NEXT_PUBLIC_APP_URL` | Public canonical site URL | `http://localhost:3000` (Dev) / `https://www.osotuafarming.website` (Prod) |
 | `CLOUDINARY_CLOUD_NAME` | Cloudinary Cloud Name | `osotua-farm` |
 | `CLOUDINARY_API_KEY` | Cloudinary API Key | `1234567890` |
 | `CLOUDINARY_API_SECRET` | Cloudinary API Secret | `secret` |
@@ -92,7 +93,7 @@ cp .env.example .env
 1. **Connect to Vercel**:
    - Import `LeyianB24/osotua-farming` repository into Vercel.
    - Configure all environment variables in **Settings → Environment Variables**.
-   - Set `NEXTAUTH_URL` to `https://osotuafarming.co.ke`.
+   - Set `NEXTAUTH_URL` and `NEXT_PUBLIC_APP_URL` to `https://www.osotuafarming.website`.
    - Set `MPESA_ENV` to `production`.
 
 2. **Database Migration & Seeding on Production**:
@@ -102,8 +103,8 @@ cp .env.example .env
    ```
 
 3. **Configure Webhooks & Callbacks**:
-   - Update Safaricom Daraja callback endpoint to `https://osotuafarming.co.ke/api/payments/mpesa/callback`.
-   - Add Stripe webhook destination `https://osotuafarming.co.ke/api/payments/stripe/webhook` in Stripe Dashboard.
+   - Update Safaricom Daraja callback endpoint to `https://www.osotuafarming.website/api/payments/mpesa/callback`.
+   - Add Stripe webhook destination `https://www.osotuafarming.website/api/payments/stripe/webhook` in Stripe Dashboard.
 
 ---
 

@@ -63,12 +63,12 @@ const DEFAULT_DESCRIPTION =
   "Discover premium livestock and farm products from Osotua Farming in Kajiado County, Kenya. Explore our breeds, farming practices, and ranch experiences.";
 
 const configuredSiteUrl = (
-  process.env.NEXT_PUBLIC_APP_URL || "https://osotuafarming.co.ke"
+  process.env.NEXT_PUBLIC_APP_URL || "https://www.osotuafarming.website"
 ).trim();
 
 /**
  * NEXT_PUBLIC_APP_URL must be an absolute URL, for example:
- * https://osotuafarming.co.ke
+ * https://www.osotuafarming.website
  *
  * URL.origin normalizes the domain and removes any path, query,
  * or fragment from the canonical site origin.
@@ -94,7 +94,7 @@ function getSiteOrigin(value: string): string {
   } catch {
     throw new Error(
       "Invalid NEXT_PUBLIC_APP_URL. Set it to a valid absolute URL, " +
-        "such as https://osotuafarming.co.ke."
+        "such as https://www.osotuafarming.website."
     );
   }
 }

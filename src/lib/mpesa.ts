@@ -67,11 +67,11 @@ export async function stkPush({
   let baseAppUrl =
     process.env.NEXT_PUBLIC_APP_URL ||
     process.env.NEXTAUTH_URL ||
-    "https://osotua-farming.vercel.app"
+    "https://www.osotuafarming.website"
 
   baseAppUrl = baseAppUrl.replace(/\/+$/, "")
   if (baseAppUrl.startsWith("http://") || baseAppUrl.includes("localhost") || baseAppUrl.includes("127.0.0.1")) {
-    baseAppUrl = "https://osotua-farming.vercel.app"
+    baseAppUrl = "https://www.osotuafarming.website"
   }
 
   const callbackUrl = `${baseAppUrl}/api/payments/mpesa/callback`

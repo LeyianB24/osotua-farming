@@ -97,7 +97,7 @@ export async function GET(req: Request) {
             }}
           >
             <span>Boran Cattle &bull; Boer Goats &bull; Sahiwal Dairy</span>
-            <span style={{ marginLeft: "auto" }}>osotuafarming.co.ke</span>
+            <span style={{ marginLeft: "auto" }}>www.osotuafarming.website</span>
           </div>
         </div>
       ),

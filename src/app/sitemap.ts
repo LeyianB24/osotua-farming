@@ -6,7 +6,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     process.env.NEXT_PUBLIC_APP_URL ||
     (process.env.VERCEL_PROJECT_PRODUCTION_URL
       ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "https://osotuafarming.co.ke")
+      : "https://www.osotuafarming.website")
 
   // Static marketing routes
   const staticRoutes: MetadataRoute.Sitemap = [
