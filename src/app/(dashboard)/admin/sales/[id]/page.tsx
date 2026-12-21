@@ -2,6 +2,8 @@ import { prisma } from "@/lib/prisma"
 import { notFound } from "next/navigation"
 import SaleDetailClient, { SaleDetailData } from "./SaleDetailClient"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Sale Detail & Receipt — Osotua Admin" }
 
 export default async function AdminSaleDetailPage({

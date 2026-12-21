@@ -544,7 +544,7 @@ async function main() {
   const USERS = [
     {
       name: process.env.ADMIN_NAME || "Farm Administrator",
-      email: process.env.ADMIN_EMAIL || "admin@osotuafarming.co.ke",
+      email: process.env.ADMIN_EMAIL || "admin@osotuafarming.com",
       phone: process.env.ADMIN_PHONE || "+254700000000",
       password: process.env.ADMIN_PASSWORD || "Admin1234!",
       role: UserRole.ADMIN,

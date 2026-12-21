@@ -4,6 +4,8 @@ import type { Metadata } from "next"
 import { imageForCategory } from "@/lib/images"
 import ProductDetailClient from "@/components/farm/ProductDetailClient"
 
+export const dynamic = "force-dynamic"
+
 const categoryIcons: Record<string, string> = {
   "Beef Cuts": "bi-shield-check",
   "Dairy Products": "bi-droplet-fill",

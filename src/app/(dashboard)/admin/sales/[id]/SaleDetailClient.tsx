@@ -229,7 +229,7 @@ export default function SaleDetailClient({ sale }: { sale: SaleDetailData }) {
         {/* Footer Guarantee */}
         <div className="pt-4 border-t border-[#EFE9DF] flex flex-col sm:flex-row sm:items-center justify-between text-[11px] font-mono text-[#7A6C5B] gap-2">
           <div>Verified Pastoral Chain &bull; Authorized by Osotua Ranch Operations</div>
-          <div className="text-[#C48D2A] font-bold">Osotua Farming Ltd &bull; info@osotuafarming.co.ke</div>
+          <div className="text-[#C48D2A] font-bold">Osotua Farming Ltd &bull; info@osotuafarming.com</div>
         </div>
       </div>
     </div>

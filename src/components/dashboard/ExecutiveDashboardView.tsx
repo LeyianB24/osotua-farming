@@ -734,7 +734,7 @@ export default function ExecutiveDashboardView({
 
       {/* ── FLOATING HELP BUTTON ── */}
       <button
-        onClick={() => alert("Osotua Farm Patron Desk: Call +254 700 000 000 or email info@osotuafarming.co.ke")}
+        onClick={() => alert("Osotua Farm Patron Desk: Call +254 700 000 000 or email info@osotuafarming.com")}
         className="fixed bottom-6 right-6 w-10 h-10 rounded-full bg-[#160F08] text-[#FAF7F2] hover:bg-[#D4A045] hover:text-[#160F08] transition-all duration-200 flex items-center justify-center font-serif font-bold text-sm shadow-xl z-40 cursor-pointer"
         aria-label="Osotua Help and Patron Assistance"
         title="Help & Support"

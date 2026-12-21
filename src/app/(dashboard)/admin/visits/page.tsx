@@ -2,6 +2,8 @@ import { prisma } from "@/lib/prisma"
 import PageHeader from "@/components/dashboard/PageHeader"
 import AdminVisitsClient, { VisitItem } from "./AdminVisitsClient"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Ranch Visits — Admin · Osotua Farming" }
 
 export default async function AdminVisitsPage() {

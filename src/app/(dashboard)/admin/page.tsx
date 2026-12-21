@@ -3,6 +3,8 @@ import { auth } from "@/lib/auth"
 import { redirect } from "next/navigation"
 import ExecutiveDashboardView from "@/components/dashboard/ExecutiveDashboardView"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Admin Portal — Osotua Farming" }
 
 export default async function AdminPage() {

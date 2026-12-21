@@ -1,5 +1,7 @@
 import EntityForm from "@/components/admin/EntityForm"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "New Article — Admin" }
 
 export default async function NewBlogPostPage() {

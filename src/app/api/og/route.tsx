@@ -1,7 +1,5 @@
 import { ImageResponse } from "next/og"
 
-export const runtime = "edge"
-
 export async function GET(req: Request) {
   try {
     const { searchParams } = new URL(req.url)
@@ -97,7 +95,7 @@ export async function GET(req: Request) {
             }}
           >
             <span>Boran Cattle &bull; Boer Goats &bull; Sahiwal Dairy</span>
-            <span style={{ marginLeft: "auto" }}>www.osotuafarming.website</span>
+            <span style={{ marginLeft: "auto" }}>osotuafarming.com</span>
           </div>
         </div>
       ),

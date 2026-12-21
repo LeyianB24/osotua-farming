@@ -3,6 +3,8 @@ import Link from "next/link"
 import PageHero from "@/components/farm/PageHero"
 import { FIELD_DAY } from "@/lib/images"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = {
   title: "Careers & Pastoral Apprenticeships",
   description: "Join the Osotua Farming team in Kajiado. Open roles for farmers, technologists, vets, and agribusiness professionals.",
@@ -174,7 +176,7 @@ export default async function CareersPage() {
               <p className="text-sm text-[#5C4835] mb-6">
                 We don&apos;t have active job openings at the moment, but we always welcome exceptional talent in agriculture, pastoral care, and technology.
               </p>
-              <a href="mailto:careers@osotuafarming.co.ke" className="btn-gold">
+              <a href="mailto:careers@osotuafarming.com" className="btn-gold">
                 <i className="bi bi-envelope-fill" />
                 <span>Send General Application</span>
               </a>

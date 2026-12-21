@@ -1,6 +1,8 @@
 import { prisma } from "@/lib/prisma"
 import AdminOrdersClient, { OrderItem } from "./AdminOrdersClient"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Orders — Admin · Osotua Farming" }
 
 export default async function AdminOrdersPage() {

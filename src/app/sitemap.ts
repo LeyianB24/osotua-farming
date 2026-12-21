@@ -1,12 +1,14 @@
 import { MetadataRoute } from "next"
 import { prisma } from "@/lib/prisma"
 
+export const dynamic = "force-dynamic"
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl =
     process.env.NEXT_PUBLIC_APP_URL ||
     (process.env.VERCEL_PROJECT_PRODUCTION_URL
       ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-      : "https://www.osotuafarming.website")
+      : "https://osotuafarming.com")
 
   // Static marketing routes
   const staticRoutes: MetadataRoute.Sitemap = [

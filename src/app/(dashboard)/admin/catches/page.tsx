@@ -2,6 +2,8 @@ import { prisma } from "@/lib/prisma"
 import Link from "next/link"
 import { AdminSection, AdminTable, AdminRow, TD, StatusBadge } from "@/components/shared/AdminSection"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "New Catches — Osotua Admin" }
 
 export default async function AdminCatchesPage() {

@@ -1,5 +1,7 @@
 import AdminTerminal from "@/components/admin/AdminTerminal"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Admin Terminal Console — Osotua Farming" }
 
 export default function AdminTerminalPage() {

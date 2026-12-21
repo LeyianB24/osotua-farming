@@ -4,6 +4,8 @@ import Link from "next/link"
 import Image from "next/image"
 import { Metadata } from "next"
 
+export const dynamic = "force-dynamic"
+
 export async function generateMetadata({
   params,
 }: {

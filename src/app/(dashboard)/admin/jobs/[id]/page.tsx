@@ -2,6 +2,8 @@ import { prisma } from "@/lib/prisma"
 import { notFound } from "next/navigation"
 import AdminJobDetailClient, { JobDetailAdminData } from "./AdminJobDetailClient"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Manage Career Post & Applications — Admin" }
 
 export default async function AdminJobDetailPage({

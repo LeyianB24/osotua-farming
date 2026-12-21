@@ -1,6 +1,8 @@
 import EntityForm from "@/components/admin/EntityForm"
 import { prisma } from "@/lib/prisma"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Register Livestock — Admin" }
 
 export default async function NewLivestockPage() {

@@ -4,6 +4,8 @@ import Image from "next/image"
 import PageHero from "@/components/farm/PageHero"
 import { FIELD_DAY } from "@/lib/images"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = {
   title: "Field Dispatch & Rangeland Stories",
   description: "Farming guides, breed profiles, seasonal updates and stories from Osotua Farming, Kajiado.",

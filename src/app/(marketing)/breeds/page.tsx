@@ -5,6 +5,8 @@ import Slideshow from "@/components/shared/Slideshow"
 import ConservationSection from "@/components/farm/ConservationSection"
 import { HERD_FIELD, LIVESTOCK_SLIDESHOW } from "@/lib/images"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = {
   title: "Pedigree Livestock & Certified Genetics",
   description: "Explore Kenya Stud Book registered pedigree Boran cattle, Sahiwal dairy cows, Boer goats, and Dorper sheep from Osotua Farming.",

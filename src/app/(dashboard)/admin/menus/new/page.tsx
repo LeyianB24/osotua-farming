@@ -1,5 +1,7 @@
 import EntityForm from "@/components/admin/EntityForm"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Create Menu — Admin" }
 
 export default function NewMenuPage() {

@@ -1,8 +1,8 @@
 import { Resend } from "resend"
 
 const resend = new Resend(process.env.RESEND_API_KEY || "re_mock_key_for_build")
-const FROM = "Osotua Farming <info@osotuafarming.co.ke>"
-const ADMIN_EMAIL = "info@osotuafarming.co.ke"
+const FROM = "Osotua Farming <info@osotuafarming.com>"
+const ADMIN_EMAIL = "info@osotuafarming.com"
 
 export async function sendOrderConfirmation({
   to,
@@ -26,7 +26,7 @@ export async function sendOrderConfirmation({
         <p>Total: <strong>KES ${totalAmount.toLocaleString()}</strong></p>
         <p>Our team will reach out shortly to confirm details.</p>
         <hr/>
-        <p style="color:#888;font-size:12px;">Osotua Farming · Kajiado, Kenya · info@osotuafarming.co.ke</p>
+        <p style="color:#888;font-size:12px;">Osotua Farming · Kajiado, Kenya · info@osotuafarming.com</p>
       </div>
     `,
   })
@@ -113,7 +113,7 @@ export async function sendContactNotification({
         <h3 style="color:#1C1208;">Message</h3>
         <p style="white-space:pre-wrap;background:#f9f9f9;padding:16px;border-left:3px solid #C4882A;">${message}</p>
         <hr/>
-        <p style="color:#888;font-size:12px;">Osotua Farming · Kajiado, Kenya · info@osotuafarming.co.ke</p>
+        <p style="color:#888;font-size:12px;">Osotua Farming · Kajiado, Kenya · info@osotuafarming.com</p>
       </div>
     `,
   })
@@ -160,7 +160,7 @@ export async function sendInvestorProspectus({
         <p>Our investor relations team will contact you within 2 business days with the full 2026 Investment Brief and next steps.</p>
         <p style="color:#888;font-size:12px;">*Projections based on historical yield rates and rangeland expansion modeling. Past performance does not guarantee future results.</p>
         <hr/>
-        <p style="color:#888;font-size:12px;">Osotua Farming · Kajiado, Kenya · info@osotuafarming.co.ke</p>
+        <p style="color:#888;font-size:12px;">Osotua Farming · Kajiado, Kenya · info@osotuafarming.com</p>
       </div>
     `,
   })

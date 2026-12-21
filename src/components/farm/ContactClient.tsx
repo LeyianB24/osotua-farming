@@ -7,7 +7,7 @@ import { FIELD_DAY } from "@/lib/images";
 
 const CONTACT_ITEMS = [
   { icon: "bi-geo-alt", label: "Location", value: "Kajiado County, Kenya", sub: "Off Magadi Road, 90 min from Nairobi CBD" },
-  { icon: "bi-envelope", label: "Email", value: "info@osotuafarming.co.ke", href: "mailto:info@osotuafarming.co.ke" },
+  { icon: "bi-envelope", label: "Email", value: "info@osotuafarming.com", href: "mailto:info@osotuafarming.com" },
   { icon: "bi-telephone", label: "Official Phone", value: "+254 755 758 208", href: "tel:+254755758208" },
   { icon: "bi-clock", label: "Office Hours", value: "Mon–Sat, 8:00 AM – 5:00 PM EAT", sub: "Closed Sundays & Public Holidays" },
 ];

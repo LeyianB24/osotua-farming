@@ -9,6 +9,8 @@ import ConservationSection from "@/components/farm/ConservationSection";
 import SocialShowcaseSection from "@/components/farm/SocialShowcaseSection";
 import BrandQuoteSection from "@/components/farm/BrandQuoteSection";
 
+export const dynamic = "force-dynamic";
+
 async function getFeaturedBreeds() {
   try {
     return await prisma.breed.findMany({

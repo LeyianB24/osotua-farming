@@ -3,6 +3,8 @@ import { prisma } from "@/lib/prisma"
 import { redirect } from "next/navigation"
 import ExecutiveDashboardView from "@/components/dashboard/ExecutiveDashboardView"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Member Command Center — Osotua Farming" }
 
 export default async function MemberDashboardPage() {
@@ -41,7 +43,7 @@ export default async function MemberDashboardPage() {
     <ExecutiveDashboardView
       user={{
         name: session.user.name || "Estate Patron",
-        email: session.user.email || "patron@osotuafarming.co.ke",
+        email: session.user.email || "patron@osotuafarming.com",
         role: displayRole,
       }}
       orders={orders.map((o) => ({

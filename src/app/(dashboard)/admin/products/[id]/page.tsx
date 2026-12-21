@@ -2,6 +2,8 @@ import { prisma } from "@/lib/prisma"
 import { notFound } from "next/navigation"
 import AdminProductEditForm from "@/components/admin/AdminProductEditForm"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Edit Product — Osotua Admin" }
 
 export default async function AdminProductEditPage({

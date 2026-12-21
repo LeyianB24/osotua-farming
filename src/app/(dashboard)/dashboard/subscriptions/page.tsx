@@ -5,6 +5,8 @@ import Link from "next/link"
 import PageHeader from "@/components/dashboard/PageHeader"
 import Badge from "@/components/dashboard/Badge"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "My Subscriptions — Osotua Farming" }
 
 export default async function SubscriptionsPage() {

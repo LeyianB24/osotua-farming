@@ -34,7 +34,7 @@ export const SOCIAL_LINKS = {
 
 export const CONTACT_INFO = {
   phone: "+254 755 758 208",
-  email: "info@osotuafarming.co.ke",
+  email: "info@osotuafarming.com",
   location: "Kajiado County, Kenya",
   subLocation: "Off Namanga Highway, 2 km from Kajiado Town",
   hours: "Mon–Sat, 8:00 AM – 5:00 PM EAT",

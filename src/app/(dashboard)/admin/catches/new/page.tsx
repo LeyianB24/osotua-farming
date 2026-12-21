@@ -1,6 +1,8 @@
 import EntityForm from "@/components/admin/EntityForm"
 import { prisma } from "@/lib/prisma"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Log New Catch — Admin" }
 
 export default async function NewCatchPage() {

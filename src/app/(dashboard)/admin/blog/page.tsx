@@ -4,6 +4,8 @@ import PageHeader from "@/components/dashboard/PageHeader"
 import DataTable from "@/components/dashboard/DataTable"
 import Badge from "@/components/dashboard/Badge"
 
+export const dynamic = "force-dynamic"
+
 export const metadata = { title: "Blog — Admin · Osotua Farming" }
 
 export default async function AdminBlogPage() {

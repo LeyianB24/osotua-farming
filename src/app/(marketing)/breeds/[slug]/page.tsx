@@ -5,6 +5,8 @@ import Image from "next/image"
 import type { Metadata } from "next"
 import { imageForBreed } from "@/lib/images"
 
+export const dynamic = "force-dynamic"
+
 export async function generateMetadata({
   params,
 }: {

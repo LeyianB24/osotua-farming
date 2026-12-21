@@ -282,11 +282,11 @@ export default function Footer() {
                 </a>
 
                 <a
-                  href="mailto:info@osotuafarming.co.ke"
+                  href="mailto:info@osotuafarming.com"
                   className="flex items-center gap-3 text-[#B5A494] hover:text-[#C99A2E] transition-colors no-underline group"
                 >
                   <i className="bi bi-envelope text-sm text-[#C99A2E]" aria-hidden="true" />
-                  <span>info@osotuafarming.co.ke</span>
+                  <span>info@osotuafarming.com</span>
                 </a>
 
                 <div className="flex items-center gap-3 text-[#B5A494]">
