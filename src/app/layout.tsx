@@ -297,6 +297,7 @@ export default function RootLayout({
   return (
     <html
       lang="en-KE"
+      data-scroll-behavior="smooth"
       className={[
         playfair.variable,
         sourceSans.variable,

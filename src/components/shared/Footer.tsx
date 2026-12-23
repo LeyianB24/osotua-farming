@@ -307,6 +307,17 @@ export default function Footer() {
           <div className="border-t border-white/10 pt-8 mt-16 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#B5A494]/60">
             <div suppressHydrationWarning>
               &copy; {new Date().getFullYear()} Osotua Farming. All rights reserved.
+              <span className="mx-2" aria-hidden="true">·</span>
+              Built by{" "}
+              <a
+                href="https://bezalel-tech.com/"
+                title="Bezalel Technologies | Global Software Engineering & Infrastructure"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-white transition-colors no-underline"
+              >
+                Bezalel Technologies
+              </a>
             </div>
             <div className="flex items-center gap-6 flex-wrap">
               <Link href="/about" className="hover:text-white transition-colors no-underline">

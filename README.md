@@ -110,5 +110,5 @@ cp .env.example .env
 
 ## 👨‍💻 Designed & Developed By
 
-Architected and developed by **[Bezalel Technologies LTD](https://www.bezalel.website/)**.  
+Architected and developed by **[Bezalel Technologies | Global Software Engineering & Infrastructure](https://bezalel-tech.com/)**.  
 All rights reserved © Osotua Farming Ltd.

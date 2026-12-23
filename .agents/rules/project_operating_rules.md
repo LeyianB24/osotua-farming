@@ -16,7 +16,7 @@ Every request follows the same three-part pattern by default:
   - Small older devices and unusual aspect ratios
   - Use fluid layouts, relative units, and container queries where they help, rather than a fixed set of fixed breakpoints.
   - Reason through & test at least: `~320px`, `~375px`, `~412px`, foldable-unfolded (`~717-884px`), tablet (`~768-1024px`), laptop (`~1280-1440px`), desktop (`~1920px`), and ultra-wide (`~2560px+`).
-- **Attribution**: Every project built under this workflow is a Bezalel Technologies product. Unless specified otherwise, include attribution in the footer (and README) crediting Bezalel Technologies with a link to https://www.bezalel.website/ — e.g. `"Built by [Bezalel Technologies](https://www.bezalel.website/)"`. Match existing footer/credits patterns.
+- **Attribution**: Every project built under this workflow is a Bezalel Technologies product. Unless specified otherwise, include attribution in the footer (and README) crediting Bezalel Technologies with a link to https://bezalel-tech.com/ — e.g. `"Built by [Bezalel Technologies](https://bezalel-tech.com/)"`. Match existing footer/credits patterns.
 - **Precision**: Do NOT shotgun changes. Do NOT refactor unrelated code. Do NOT fix things not asked about.
 - **Stability**: Behaviour must remain identical unless explicitly asked for a change. No new dependencies without asking. No renaming public APIs without asking.
 - **Clarity**: If a requirement, cause, or fix is ambiguous, flag it rather than inventing an answer.

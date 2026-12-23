@@ -22,7 +22,6 @@ export default auth((req) => {
 
     const role = (req.auth?.user as { role?: string } | undefined)?.role
     if (role !== "ADMIN") {
-      // Non-admin members attempting to access /admin are silently directed to their member portal
       return NextResponse.redirect(new URL("/dashboard", req.url))
     }
   }
